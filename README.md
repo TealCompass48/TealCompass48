@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hey, I'm TealCompass48 ⚡
 
-<!--
-**TealCompass48/TealCompass48** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ML engineer who is never far from podcasts
 
-Here are some ideas to get you started:
+**Toolbox:** Rust & WebAssembly, Julia, Swift, Elixir, JavaScript, C#
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### A few things about me
+
+- 🌱 Learning Italian and Serbian
+- 📍 Based in Ho Chi Minh City
+
+### Right now
+
+- 🔨 Building a tiny web service
+- 📍 Around Ho Chi Minh City
+- 🧪 Exploring developer tooling
+
+_Happy coding!_
